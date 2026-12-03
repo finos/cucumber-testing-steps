@@ -35,11 +35,11 @@
     "@types/node": "^20.0.0",
     "c8": "^9.0.0",
     "quickpickle": "^1.11.2",
-    "@cucumber/cucumber": "^10.3.1",
+    "@cucumber/cucumber": "^13.3.0",
     "ts-node": "^10.0.0",
     "tsx": "^4.0.0",
     "typescript": "^5.0.0",
-    "vitest": "^3.0.0"
+    "vitest": "^5.1.2"
   },
   "files": [
     "dist/**/*",
